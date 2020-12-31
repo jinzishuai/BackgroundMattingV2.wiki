@@ -1,0 +1,11 @@
+# Installation with Conda
+
+## With GPU on Windows
+
+```
+(bgm2) C:\ZeroBox\src\BackgroundMattingV2>conda install pytorch=1.7.0 torchvision=0.8.1 cudatoolkit=10.2 -c pytorch
+```
+
+## With CPU on Linux
+
+
